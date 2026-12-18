@@ -1,10 +1,10 @@
 ### NT Toolkit
 
-Des outils web qui font gagner du temps.
+Web tools that save you time.
 
-**NT Career** : suivi de candidatures, import d'offres en un clic, CV et lettres générés par IA, relances au bon moment.
-**NT Perf** : suivi de performance.
+**NT Career**: job application tracker with one-click job import, AI-generated CVs and cover letters, and timely follow-up reminders.
+**NT Perf**: performance tracking.
 
-Conçus, hébergés et supervisés en interne : Next.js, Supabase, Go, Python, auto-hébergement sécurisé.
+Built, hosted and monitored in-house: Next.js, Supabase, Go, Python, secure self-hosting.
 
-<samp><a href="https://nt-toolkit.com">nt-toolkit.com</a> · <a href="mailto:contact@nt-toolkit.com">contact@nt-toolkit.com</a> · fondé par <a href="https://github.com/mchahb">@mchahb</a></samp>
+<samp><a href="https://nt-toolkit.com">nt-toolkit.com</a> · <a href="mailto:contact@nt-toolkit.com">contact@nt-toolkit.com</a> · founded by <a href="https://github.com/mchahb">@mchahb</a></samp>
